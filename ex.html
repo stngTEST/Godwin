@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Offline Dinosaur Game</title>
+	<style>
+		body {
+			background: #f7f7f7;
+			margin: 0;
+			font-family: 'Segoe UI', Arial, sans-serif;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+			height: 100vh;
+		}
+		.game-container {
+			background: #fff;
+			border: 1px solid #ccc;
+			border-radius: 8px;
+			box-shadow: 0 2px 8px #0001;
+			padding: 40px 32px 24px 32px;
+			text-align: center;
+		}
+		.dino {
+			font-size: 64px;
+			margin-bottom: 16px;
+		}
+		.score {
+			font-size: 1.2rem;
+			color: #888;
+			margin-bottom: 16px;
+		}
+		.message {
+			font-size: 1.1rem;
+			color: #333;
+			margin-bottom: 8px;
+		}
+		.ground {
+			width: 220px;
+			height: 4px;
+			background: #888;
+			margin: 0 auto 16px auto;
+			border-radius: 2px;
+		}
+		@media (max-width: 500px) {
+			.game-container { padding: 20px 4vw; }
+			.dino { font-size: 40px; }
+			.ground { width: 120px; }
+		}
+	</style>
+</head>
+<body>
+	<div class="game-container">
+		<div class="dino">&#128046;</div>
+		<div class="ground"></div>
+		<div class="score">SCORE: 00000</div>
+		<div class="message">Press <b>Space</b> to start</div>
+		<div class="message" style="color:#888;font-size:0.95rem;">(This is a static demo)</div>
+	</div>
+</body>
+</html>
